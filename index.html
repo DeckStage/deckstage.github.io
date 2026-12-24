@@ -122,5 +122,20 @@
   <h2>Website privacy notice</h2>
   <p>This page is hosted on GitHub Pages, a service of GitHub. To deliver the page and protect the service against abuse, GitHub may process your IP address and request data, such as the page requested, the time and your browser&rsquo;s user agent, in its server logs. This website sets no cookies and uses no analytics.</p>
 </main>
+<style>
+  #back-to-top { position: fixed; right: 24px; bottom: 24px; width: 48px; height: 48px; border-radius: 50%; border: 1px solid #d8b45a; background: #22252b; color: #d8b45a; font-size: 22px; line-height: 1; cursor: pointer; box-shadow: 0 4px 16px rgba(0,0,0,.45); opacity: 0; pointer-events: none; transition: opacity .25s ease, background .25s ease, color .25s ease; z-index: 1000; }
+  #back-to-top.visible { opacity: 1; pointer-events: auto; }
+  #back-to-top:hover, #back-to-top:focus-visible { background: #d8b45a; color: #17191d; outline: none; }
+</style>
+<button id="back-to-top" type="button" aria-label="Back to top" title="Back to top">&#8593;</button>
+<script>
+  (function () {
+    var button = document.getElementById('back-to-top');
+    function toggle() { button.classList.toggle('visible', window.scrollY > 300); }
+    window.addEventListener('scroll', toggle, { passive: true });
+    toggle();
+    button.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  })();
+</script>
 </body>
 </html>
