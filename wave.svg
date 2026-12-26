@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240">
+<defs>
+ <linearGradient id="r" x1="0" x2="1" y1=".55" y2=".4"><stop stop-color="#1453e5" stop-opacity="0"/><stop offset=".5" stop-color="#174eee"/><stop offset=".71" stop-color="#10c2ff"/><stop offset="1" stop-color="#153bfa"/></linearGradient>
+ <linearGradient id="w" x1=".2" x2="1"><stop stop-color="#0064ff" stop-opacity="0"/><stop offset=".55" stop-color="#0e47eb" stop-opacity=".38"/><stop offset="1" stop-color="#0065fa" stop-opacity=".03"/></linearGradient>
+ <filter id="blur" x="-.4" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="19"/></filter>
+ <path id="a" d="M0 52C340 -34 496 268 835 -80"/>
+ <path id="b" d="M90 75C328 14 487 217 831 16"/>
+</defs>
+<path fill="url(#w)" d="M0 48C310 -30 540 265 820 -104L820 52C528 249 330 0 0 48"/>
+<g stroke="url(#r)" fill="none">
+<g filter="url(#blur)" stroke-width="34"><use href="#a"/><use href="#b" opacity=".58"/></g>
+<use href="#a" stroke-width="7"/><use href="#a" transform="translate(0 -12)" opacity=".5"/>
+<use href="#b" stroke-width="3"/><use href="#b" transform="translate(0 9)" opacity=".55"/>
+<path stroke-width="2" d="M24 55C356 -30 502 268 835 -81" stroke="#a6ecff" opacity=".6"/>
+<path d="M92 69C382 29 494 231 820 121" opacity=".6"/>
+</g></svg>
