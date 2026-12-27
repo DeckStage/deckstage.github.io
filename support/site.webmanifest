@@ -1,0 +1,22 @@
+{
+  "id": "/support/",
+  "name": "DS Support",
+  "short_name": "DS Support",
+  "start_url": "/support/",
+  "scope": "/support/",
+  "display": "standalone",
+  "theme_color": "#02071a",
+  "background_color": "#02071a",
+  "icons": [
+    {
+      "src": "/deckstage-180.png",
+      "type": "image/png",
+      "sizes": "180x180"
+    },
+    {
+      "src": "/deckstage-320.png",
+      "type": "image/png",
+      "sizes": "320x320"
+    }
+  ]
+}

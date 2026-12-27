@@ -69,8 +69,6 @@ main ul li::marker{color:var(--gold)}
 .dstoc li:after{pointer-events:none}
 .dsback{display:flex;align-items:center;justify-content:center;padding:0}
 #back-to-top:focus-visible{opacity:1;outline:3px solid #ffd66d}
-#back-to-top{font:0/0 sans-serif}
-#back-to-top:before{content:"";width:12px;height:12px;border:solid #a8e4ff;border-width:2px 2px 0 0;transform:translateY(3px) rotate(-45deg)}
 footer{padding-right:50px}
 footer a{font-size:15px;min-height:28px;margin-top:6px}
 footer .dsicon{width:1.4em;height:1.4em}
@@ -100,3 +98,4 @@ details summary{padding:9px 0}
 .card:not(.contents) li{position:relative;padding-left:1.35em}
 .card:not(.contents) li:before{position:absolute;content:"";left:2px;top:.46em;width:.52em;height:.52em;border-radius:50%;background:var(--gold)}
 @media(max-width:799px){body:not(#top) main>p:last-of-type{padding-bottom:30px}}
+.dsback svg.dsicon{width:22px;height:22px;display:block;margin:0;flex:none}
