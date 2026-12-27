@@ -136,10 +136,12 @@
 </main>
 <style>
   #back-to-top { position: fixed; right: 12px; bottom: 12px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid #d8b45a; background: #22252b; color: #d8b45a; font-size: 22px; line-height: 1; cursor: pointer; box-shadow: 0 4px 16px rgba(0,0,0,.45); opacity: 0; pointer-events: none; transition: opacity .25s ease, background .25s ease, color .25s ease; z-index: 1000; }
+  #back-to-top::before { content: none; }
+  #back-to-top .dsicon { width: 22px; height: 22px; display: block; margin: 0; }
   #back-to-top.visible { opacity: 1; pointer-events: auto; }
   #back-to-top:hover, #back-to-top:focus-visible { background: #d8b45a; color: #17191d; outline: none; }
 </style>
-<button id="back-to-top" type="button" aria-label="Back to top" title="Back to top">&#8593;</button>
+<button id="back-to-top" type="button" aria-label="Back to top" title="Back to top"><svg aria-hidden="true" class="dsicon" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15l7-7 7 7"/></svg></button>
 <script>
   (function () {
     var button = document.getElementById('back-to-top');
