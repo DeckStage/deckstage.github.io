@@ -14,4 +14,13 @@
 <a class="dsaction" href="https://docs.google.com/forms/d/e/1FAIpQLSeWS6r3UHJUirABJ1BBkwv7IZnA4mUnpZhf9UcZKih7LpvuZA/viewform">Open Feedback Form</a>
 <p>Opens in Google Forms</p></main>
 <footer><a href="/support/">Support &amp; Feedback</a><a href="/">Privacy Policy</a></footer>
+<script>
+(function () {
+  const standalone = navigator.standalone === true ||
+    (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+  if (!standalone) return;
+  const form = document.querySelector('a.dsaction[href]');
+  if (form) window.location.replace(form.href);
+})();
+</script>
 </body></html>
